@@ -36,7 +36,7 @@ function checkPassword(password) {
             break;         
 
     }
-    return `${text} (оценка ${mark} из пяти)`
+    return `${text} (оценка ${mark} из 5)`
 }
 
 
