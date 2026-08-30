@@ -48,9 +48,9 @@ let index = 0;
 // const nextRandom = (number) => (16807 * number) % 2147483647;
 let current = seed;
 const { useUppercase = true, useDigits = true, useSpecial = false } = options;
-if (options.useUppercase) alphabet += UPPERCASE;
-if (options.useDigits) alphabet += DIGITS;
-if (options.useSpecial) alphabet += SPECIAL;
+if (useUppercase) alphabet += UPPERCASE;
+if (useDigits) alphabet += DIGITS;
+if (useSpecial) alphabet += SPECIAL;
 let len = alphabet.length;
 
 if (length <=0 ) return "";

@@ -9,3 +9,4 @@ console.log("== Проверка надёжности ==");
 console.log("abc        ->", checkPassword("abc"));
 console.log("abcdef1234 ->", checkPassword("abcdef1234"));
 console.log("Abcdef123! ->", checkPassword("Abcdef123!"));
+// console.log(generatePassword( 8, 1 ));
